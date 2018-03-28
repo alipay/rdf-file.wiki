@@ -13,6 +13,7 @@
      
 Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完整数据之间通过换行符分割， 一条完整数据又可以有多个字段组成 
 
+# 分布式环境下的文件处理
 
 # 文档索引
 1.[组件概览](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%A6%82%E8%A7%88)   
