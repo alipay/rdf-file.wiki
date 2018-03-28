@@ -15,6 +15,9 @@ Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完
 
 # 分布式环境下的文件处理
 
+# ORM映射
+  说白了结构化的文本文件数据内容跟关系型数据库数据关系类似， 在对象与关系型数据库之间我们有hibernate、mybatis(ibatis)等orm框架做自动映射类型转换，同样在对象与文本数据之间Rdf-File起到了orm映射和类型转换的作用。
+
 # 文档索引
 1.[组件概览](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%A6%82%E8%A7%88)   
 2.1 [组件使用--组件默认配置](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E9%BB%98%E8%AE%A4%E9%85%8D%E7%BD%AE)  
