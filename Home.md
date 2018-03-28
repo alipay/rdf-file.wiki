@@ -37,6 +37,7 @@ Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完
 8. 文件排序
 9. 文件多协议（格式）支持
 10. 用户自定义文件协议
+11. 自动类型转换
 
 # 文档索引
 1.[组件概览](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%A6%82%E8%A7%88)   
