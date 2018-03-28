@@ -1,4 +1,17 @@
 # 结构化文本文件
+系统间交互方式有很多如rpc、message、http、webservice等，在金融机构、监管行之间数据交互一般是文件  
+  
+这种文件一般是文本文件且文件有特定的结构
+1. 国标文件[开放式基金业务数据交换协议](https://wenku.baidu.com/view/b8683921ccbff121dd3683d1.html?pn=50)的第5章描述了交互文件的格式， 通过组件的[FUND](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E5%86%85%E7%BD%AE%E5%8D%8F%E8%AE%AE%E4%B9%8Bfund)协议（格式）能够对国标文件进行处理
+2. 非标文件是与国标文件想对而言的，如[SP](      https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E5%86%85%E7%BD%AE%E5%8D%8F%E8%AE%AE%E4%B9%8BSP)、[DE](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E5%86%85%E7%BD%AE%E5%8D%8F%E8%AE%AE%E4%B9%8BDE)或者用户自定义的协议（格式）  
+   有了标准文件，为什么还要非标文件  
+   标准文件有如下几个特点：  
+   (1) 数据字段采用定长补位方式后难于阅读   
+   (2) 数据字段采用定长补位方式后浪费空间
+   (3) 因为是标准，定义的文件内容冗余很多，能用到的字段也很少，存在不不要的空间浪费   
+   所以非标文件是交互双方约定一中文件交互格式，即能节约空间，又能方便阅读
+     
+Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完整数据之间通过换行符分割， 一条完整数据又可以有多个字段组成 
 
 
 # 文档索引
