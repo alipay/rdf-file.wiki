@@ -89,4 +89,5 @@ Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完
 3.7 [组件原理设计--数据核对原理](https://github.com/alibaba/rdf-file/wiki/%E6%95%B0%E6%8D%AE%E6%A0%B8%E5%AF%B9)    
 3.8 [组件原理设计--文件唯一性校验原理](https://github.com/alibaba/rdf-file/wiki/%E6%96%87%E4%BB%B6%E5%94%AF%E4%B8%80%E6%80%A7%E6%A0%A1%E9%AA%8C)    
 
-# 
+# 成员技术博客
+斩秋 [https://blog.csdn.net/quhongwei_zhanqiu](https://blog.csdn.net/quhongwei_zhanqiu)  
