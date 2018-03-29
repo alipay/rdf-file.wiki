@@ -40,7 +40,7 @@ Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完
 11. 自动类型转换
 
 # 招聘
-蚂蚁财富通用技术base上海，欢迎各位加入！！！  
+蚂蚁财富通用技术，base上海，欢迎各位加入！！！  
 查看[job model](https://www.lagou.com/jobs/3502001.html)   
 或直接将简历投递到hongwei.quhw@antfin.com   
 
