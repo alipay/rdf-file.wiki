@@ -82,7 +82,7 @@ seq_1|ins
 	</tail>
 </protocol>
 ```
-1. De人我就跟sp区别在于头
+1. De协议跟sp区别在于头
 2. <output>${column.desc()}</output> 数据数据定义模板字段描述信息
 3. <output>:</output> 输出常量冒号
 4. output="${bodycolumn.horizontal(desc)} 将数据定义模板body字段描述横向输出
