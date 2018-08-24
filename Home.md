@@ -26,6 +26,8 @@ Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完
 # ORM映射
   说白了结构化的文本文件数据内容跟关系型数据库数据关系类似， 在对象与关系型数据库之间我们有hibernate、mybatis(ibatis)等orm框架做自动映射类型转换，同样在对象与文本数据之间Rdf-File起到了orm映射和类型转换的作用。
 
+#组件接入 [组件使用--组件接入](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%8E%A5%E5%85%A5)
+
 # 组件功能
 1. 文件个性化参数配置
 2. 文件读
@@ -75,8 +77,7 @@ Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完
 2.5.8 [组件使用--接口说明--FileSorter](https://github.com/alibaba/rdf-file/wiki/%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E%E4%B9%8BFileSorter)  
 2.5.9 [组件使用--接口说明--FileStorage](https://github.com/alibaba/rdf-file/wiki/%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E%E4%B9%8BFileStorage)  
 2.5.10 [组件使用--接口说明--FileSplitter](https://github.com/alibaba/rdf-file/wiki/%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E%E4%B9%8BFileSplitter)  
-2.6.1 [组件使用--编码建议--常量](https://github.com/alibaba/rdf-file/wiki/%E7%BC%96%E7%A0%81%E5%BB%BA%E8%AE%AE%E4%B9%8B%E5%B8%B8%E9%87%8F)   
-2.7 [组件使用--组件接入](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%8E%A5%E5%85%A5)  
+2.6.1 [组件使用--编码建议--常量](https://github.com/alibaba/rdf-file/wiki/%E7%BC%96%E7%A0%81%E5%BB%BA%E8%AE%AE%E4%B9%8B%E5%B8%B8%E9%87%8F)     
 3.1 [组件原理设计--组件架构](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%9E%B6%E6%9E%84)  
 3.2 [组件原理设计--微内核+插件机制](https://github.com/alibaba/rdf-file/wiki/%E5%BE%AE%E5%86%85%E6%A0%B8-%E6%8F%92%E4%BB%B6%E6%9C%BA%E5%88%B6)   
 3.3 [组件原理设计--协议布局扩展机制](https://github.com/alibaba/rdf-file/wiki/%E5%8D%8F%E8%AE%AE%E5%B8%83%E5%B1%80%E6%89%A9%E5%B1%95%E6%9C%BA%E5%88%B6)  
