@@ -12,6 +12,7 @@
 | storageConfig |是||文件操作的存储配置|
 | processorKeys |否||processor回调指定的key|
 | summaryEnable |否| false |是否开启汇总功能|
+|createEmptyFile|否| false |写文件时，如果没有数据是否生成空文件|
 | rowValidators |否||设置行级校验器|
 | columnSplit |否||保留属性，先不要关注|
 | offset |否||文件分片操作起始位置，通过setPartial方法设置|
