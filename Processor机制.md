@@ -12,7 +12,7 @@ spring的BeanFactoryPostProcessor和BeanPostProcessor机制，使得用户在容
 # 内置实现
 ![](https://raw.githubusercontent.com/wiki/alibaba/rdf-file/img/rdf-file-processor.png)
   
-proccesor实现配置默认存放于: META-INF/rdf-file/com.alipay.rdf.file.spi.RdfFileProcessorSpi 文件中  
+proccesor实现配置默认存放于: META-INF/rdf-file/services/com.alipay.rdf.file.spi.RdfFileProcessorSpi 文件中  
   
 rdf-file-core文件内容  
 ```
