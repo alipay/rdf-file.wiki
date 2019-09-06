@@ -2,7 +2,7 @@
 系统间交互方式有很多如rpc、message、http、webservice等，在金融机构、监管行之间数据交互一般是文件  
   
 这种文件是文本文件且文件有特定的结构
-1. 国标文件[开放式基金业务数据交换协议](https://wenku.baidu.com/view/b8683921ccbff121dd3683d1.html?pn=50)的第5章描述了交互文件的格式， 通过组件的[FUND](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E5%86%85%E7%BD%AE%E5%8D%8F%E8%AE%AE%E4%B9%8Bfund)协议（格式）能够对国标文件进行处理
+1. 国标文件[开放式基金业务数据交换协议](http://www.chinaclear.cn/zdjs/jjzysjjhpt/201801/b1b2f4f2c98e4d20b67f40a0e526aaf0.shtml)下载附件后第5章描述了交互文件的格式， 通过组件的[FUND](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E5%86%85%E7%BD%AE%E5%8D%8F%E8%AE%AE%E4%B9%8Bfund)协议（格式）能够对国标文件进行处理
 2. 非标文件是与国标文件相对而言的，如[SP](      https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E5%86%85%E7%BD%AE%E5%8D%8F%E8%AE%AE%E4%B9%8BSP)、[DE](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E5%86%85%E7%BD%AE%E5%8D%8F%E8%AE%AE%E4%B9%8BDE)或者用户自定义的协议（格式）  
    有了标准文件，为什么还要非标文件  
    标准文件有如下几个特点：  
