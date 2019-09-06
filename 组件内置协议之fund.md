@@ -1,4 +1,4 @@
-国家标准：开放式基金业务数据交换协议（[https://wenku.baidu.com/view/b8683921ccbff121dd3683d1.html](http://www.chinaclear.cn/zdjs/editor_file/20161014111132532.pdf)）
+国家标准：开放式基金业务数据交换协议（[http://www.chinaclear.cn/zdjs/editor_file/20161014111132532.pdf](http://www.chinaclear.cn/zdjs/editor_file/20161014111132532.pdf)）
 
 # 一：fund协议布局模板
 1.fund协议文件数据是定长而不是通过分隔符分割的  
