@@ -50,7 +50,7 @@ Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完
 蚂蚁集团，是移动支付平台「支付宝」的母公司，也是领先的金融科技开放平台，致力于以科技推动包括金融服务业在内的全球现代服务业的数字化升级，携手合作伙伴，为消费者和小微企业提供普惠、绿色、可持续的服务，为世界带来微小而美好的改变。
 
 简历投递到hongwei.quhw@antfin.com 
-![image](https://user-images.githubusercontent.com/3232378/157001628-ea30f5e9-6210-46f9-bc02-b4b9588b70d0.png)
+![image](https://user-images.githubusercontent.com/3232378/157001729-2a1119cf-c04e-4c55-9ba5-2e2624ec1314.png)
   
 
 # 文档索引
