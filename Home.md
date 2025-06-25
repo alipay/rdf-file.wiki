@@ -40,18 +40,7 @@ Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完
 11. 自动类型转换
 
 # 组件接入
-  [https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%8E%A5%E5%85%A5](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%8E%A5%E5%85%A5)
-
-# 招聘
-蚂蚁集团大安全技术部门，AI工程异常检测平台团队，欢迎各位加入！！！  
-### 关于我们：
-我们是蚂蚁集团大安全技术部门，AI工程异常检测平台团队。我们致力于应用前沿的人工智能、工程技术、前端交互技术，与互联网黑产做斗争，第一时间发现黑产新手法。你知道，如何在亿级大规模数据平台上，分布式运行最前沿的异常检测算法吗？你想知道大规模图计算如何应用到业务安全领域的吗？你想知道，如何构建大规模分布式在线应用，抵挡住逐年增长的双十一压力吗？你想知道，如何使用最新的前端交互技术，打造体验极强的安全异常分析产品平台吗。欢迎加入我们，加入技术人的天堂。
-
-蚂蚁集团，是移动支付平台「支付宝」的母公司，也是领先的金融科技开放平台，致力于以科技推动包括金融服务业在内的全球现代服务业的数字化升级，携手合作伙伴，为消费者和小微企业提供普惠、绿色、可持续的服务，为世界带来微小而美好的改变。
-
-简历投递到hongwei.quhw@antfin.com 
-![image](https://user-images.githubusercontent.com/3232378/157001729-2a1119cf-c04e-4c55-9ba5-2e2624ec1314.png)
-  
+  [https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%8E%A5%E5%85%A5](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%8E%A5%E5%85%A5)  
 
 # 文档索引
 1.[组件概览](https://github.com/alibaba/rdf-file/wiki/%E7%BB%84%E4%BB%B6%E6%A6%82%E8%A7%88)   
@@ -96,6 +85,4 @@ Rdf-File处理的结构化文本文件可以有head、body、tail三部分，完
 3.6 [组件原理设计--集群环境文件处理](https://github.com/alibaba/rdf-file/wiki/%E9%9B%86%E7%BE%A4%E7%8E%AF%E5%A2%83%E6%96%87%E4%BB%B6%E5%A4%84%E7%90%86)  
 3.7 [组件原理设计--数据核对原理](https://github.com/alibaba/rdf-file/wiki/%E6%95%B0%E6%8D%AE%E6%A0%B8%E5%AF%B9)    
 3.8 [组件原理设计--文件唯一性校验原理](https://github.com/alibaba/rdf-file/wiki/%E6%96%87%E4%BB%B6%E5%94%AF%E4%B8%80%E6%80%A7%E6%A0%A1%E9%AA%8C)    
-
-# 成员技术博客
-斩秋 [https://blog.csdn.net/quhongwei_zhanqiu](https://blog.csdn.net/quhongwei_zhanqiu)  
+ 
